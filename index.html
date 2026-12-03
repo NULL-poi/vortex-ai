@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090711">
+  <meta name="description" content="VORTEX AI — ваш интеллектуальный помощник">
+  <title>VORTEX AI</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><span class="brand-mark">V</span><span>VORTEX <b>AI</b></span></div>
+      <button class="new-chat" id="newChat">＋ Новый диалог</button>
+      <div class="side-label">ИСТОРИЯ</div>
+      <div class="history" id="history"></div>
+      <div class="side-bottom">
+        <div class="model-status"><span class="status-dot"></span><span id="modelStatus">Модель не подключена</span></div>
+        <div class="profile"><div class="avatar">V</div><div><b>Гость</b><small>Локальный режим</small></div></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Меню">☰</button>
+        <div class="mobile-brand">VORTEX <b>AI</b></div>
+        <div class="top-spacer"></div>
+        <span class="version">PREVIEW 1.0</span>
+      </header>
+
+      <section class="conversation" id="conversation">
+        <div class="welcome" id="welcome">
+          <div class="orb"><span>V</span></div>
+          <p class="eyebrow">ВАШ ИНТЕЛЛЕКТУАЛЬНЫЙ ПОМОЩНИК</p>
+          <h1>Добро пожаловать в<br><span>VORTEX AI</span></h1>
+          <p class="welcome-copy">Задавайте вопросы, изучайте идеи и создавайте новое.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Помоги придумать идею для сайта">✦ <span><b>Придумать идею</b><small>Найти вдохновение для проекта</small></span></button>
+            <button class="suggestion" data-prompt="Объясни, как работает искусственный интеллект">⌘ <span><b>Узнать новое</b><small>Разобраться в сложной теме</small></span></button>
+            <button class="suggestion" data-prompt="Напиши пример простого HTML-сайта">◇ <span><b>Написать код</b><small>Начать создавать приложение</small></span></button>
+            <button class="suggestion" data-prompt="Составь план развития моего проекта">↗ <span><b>Развить проект</b><small>Превратить идею в план</small></span></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+
+      <footer class="composer-wrap">
+        <div class="composer">
+          <textarea id="prompt" rows="1" placeholder="Напишите сообщение VORTEX AI..." aria-label="Сообщение"></textarea>
+          <button class="send-btn" id="sendBtn" aria-label="Отправить">↑</button>
+        </div>
+        <p class="disclaimer">VORTEX AI может ошибаться. Проверяйте важную информацию.</p>
+      </footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
